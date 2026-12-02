@@ -11,15 +11,15 @@ I enjoy building software applications, developing machine learning models, and 
 
 **Programming Languages**
 
-Python · C# · SQL · HTML · CSS
+Python · C# · SQL · HTML · CSS · Java · React
 
 **AI & Machine Learning**
 
-TensorFlow · PyTorch · Scikit-learn · Deep Learning · Computer Vision
+TensorFlow · PyTorch · Scikit-learn · Deep Learning · Computer Vision · Sagemaker
 
 **Cloud & DevOps**
 
-AWS · Docker · GitHub Actions · CI/CD · DVC · DagsHub
+AWS · Docker · GitHub Actions · CI/CD · DVC · DagsHub · ECR 
 
 **Databases & Development Tools**
 
