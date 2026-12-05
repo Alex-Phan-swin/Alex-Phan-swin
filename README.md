@@ -11,7 +11,7 @@ I enjoy building software applications, developing machine learning models, and 
 
 **Programming Languages**
 
-Python · C# · SQL · HTML · CSS · Java · React
+Python · C# · SQL · HTML · CSS · JavaScript · React
 
 **AI & Machine Learning**
 
