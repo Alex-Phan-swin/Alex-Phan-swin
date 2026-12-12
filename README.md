@@ -78,17 +78,6 @@ Developed a movie discovery application that allows users to explore and search 
 - Developed a responsive user interface using React.
 - Worked with API integration and frontend component development.
 
-### 🩺 Medical Report Generation & Radiology Analysis
-
-**Technologies:** Python · PyTorch · TensorFlow · Generative AI · Computer Vision
-
-Worked on an AI-based medical imaging project combining radiology scan analysis and medical report generation.
-
-- Investigated generative AI approaches for medical report generation.
-- Worked with medical imaging preprocessing and normalization.
-- Experimented with data augmentation and transfer learning.
-- Investigated model fine-tuning and overfitting reduction.
-- Collaborated through an Agile development workflow using Jira and Git.
   
 📫 Connect With Me
 
